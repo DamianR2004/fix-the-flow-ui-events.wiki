@@ -84,6 +84,7 @@ Dit lijk heel erg op het event hiervoor want als er op een hoofdletter op het to
 ## Keydown 
 
 Net als de andere 2 lijken ze weer erg op elkaar. Hier is het zo als er specifiek op een kleine letter wordt geklikt dat er een interactie wordt uitgevoerd. In mijn site heb ik dit toegepast door ```if (e.key === 's')``` te gebruiken. En ook is het weer als er op de grote letter S wordt geklikt dan gaat de interactie niet door. Hieronder staat weer de snippets van JS en CSS en een screenshot van de animatie:
+
 <img width="500" alt="Scherm­afbeelding 2023-12-12 om 20 59 23" src="https://github.com/DamianR2004/fix-the-flow-ui-events/assets/144007686/c042b8c0-8a06-48b6-b369-d94336ed3633">
 
 
@@ -95,6 +96,16 @@ Net als de andere 2 lijken ze weer erg op elkaar. Hier is het zo als er specifie
 
 ## Mouseover 
 
+Ook heb ik nog het mouseover event ingevoegd. Deze functie lijkt heel erg op 'hover' binnen CSS want als er met de cursor over het element gaat dan wordt de functie uitgevoerd. In mijn voorbeeld draait het element als de muis er overheen gaat. Ook heb ik weer gebruik gemaakt van toggle, dus als de muis er niet meer opzit dan stopt de interactie. Hieronder heb ik weer een screenshot van de animatie met de 2 snippets neergezet:
+
+<img width="500" alt="Scherm­afbeelding 2023-12-12 om 21 44 44" src="https://github.com/DamianR2004/fix-the-flow-ui-
+events/assets/144007686/450b1e58-5708-4162-bcc9-7d792437074a">
+
+[Mouseover Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L67-L80)
+
+[Mouseover Event CSS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/style/style.css#L209-L215)
+
+### Bronnen
 
 # Integreren
 
