@@ -48,6 +48,8 @@ Door op de button of op het element te klikken is het mogelijk om een interactie
 
 [Click Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L37-L64)
 
+[Click Event CSS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/style/style.css#L103-L206)
+
 <img width="500" alt="Scherm­afbeelding 2023-12-12 om 20 29 51" src="https://github.com/DamianR2004/fix-the-flow-ui-events/assets/144007686/adec8cfd-02dc-4a7d-a148-f5eced1d59ba">
 
 
@@ -56,6 +58,8 @@ Door op de button of op het element te klikken is het mogelijk om een interactie
 Als er dubbel op een element of button wordt geklikt dan wordt de interactie geactiveerd. In mijn voorbeeld heb ik dit ook toegepast. Want als er dubbel wordt gelikt op mijn eerste a element dan opent er een nieuwe pagina. Dit heb ik gedaan met window.open en de toevoeging van een link. Hier heb ik geen toggle toegevoegd omdat het onnodig was. Hieronder heb ik nog een snippet van mijn JS ingevoegd, dit keer zonder screenshot omdat het niet te laten zien is.
 
 [Dblclick Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L17-L30)
+
+
 
 
 ##  Keypress
@@ -98,14 +102,75 @@ Net als de andere 2 lijken ze weer erg op elkaar. Hier is het zo als er specifie
 
 Ook heb ik nog het mouseover event ingevoegd. Deze functie lijkt heel erg op 'hover' binnen CSS want als er met de cursor over het element gaat dan wordt de functie uitgevoerd. In mijn voorbeeld draait het element als de muis er overheen gaat. Ook heb ik weer gebruik gemaakt van toggle, dus als de muis er niet meer opzit dan stopt de interactie. Hieronder heb ik weer een screenshot van de animatie met de 2 snippets neergezet:
 
-<img width="500" alt="Scherm­afbeelding 2023-12-12 om 21 44 44" src="https://github.com/DamianR2004/fix-the-flow-ui-
-events/assets/144007686/450b1e58-5708-4162-bcc9-7d792437074a">
+<img width="500" alt="Scherm­afbeelding 2023-12-12 om 21 44 44" src="https://github.com/DamianR2004/fix-the-flow-ui-events/assets/144007686/fac2797c-e997-47d7-a5dd-fb96636fb730">
+
 
 [Mouseover Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L67-L80)
 
 [Mouseover Event CSS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/style/style.css#L209-L215)
 
+## Mouseleave
+
+Daarnaast heb ik ook nog een mouseleave ingevoegd. Dit is bijna het tegenovergestelde van de mouseover. Hier gaat de interactie pas werken als de cursor stopt met het aanraken van een button of ander element. Dit heb ik in mijn website gebruikt want als de muis stopt met het aanraken van het a element wordt het groter door middel van ```scale```, en ook hier heb ik weer toggle gebruikt. Hieronder heb ik weer een screenshot en beide snippets ingevoegd:
+
+<img width="500" alt="Scherm­afbeelding 2023-12-12 om 21 53 15" src="https://github.com/DamianR2004/fix-the-flow-ui-events/assets/144007686/69414216-77ab-41bd-bafb-64a93942bfc1">
+
+[Mouseleave Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L132-L145)
+
+[Mouseleave Event CSS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/style/style.css#L244-L248)
+
+## Focus
+
+Wat ook nog een leuk event is is het gebruik van focus. Hiermee activeert de interactie pas als je door de website heen tabbed en het 'uitgekozen' element raakt. Ik heb geen idee of dit heel erg handig is om te gebruiken als er een screenreader wordt gebruikt aangezien er allemaal animaties kunnen komen, dan is het nog de vraag of er een alt of title wordt voorgelezen. Dit heb ik in mijn site gebruikt door het element van kleur te veranderen en een rotate toe te voegen. Hieronder heb ik weer een screenshot uit mijn eigen site ingevoegd en de 2 snippets:
+
+<img width="500" alt="Scherm­afbeelding 2023-12-12 om 22 04 31" src="https://github.com/DamianR2004/fix-the-flow-ui-events/assets/144007686/cf31a72b-d0fa-49a5-82c0-4e8ec51a4fab">
+
+[Focus Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L148-L157)
+
+[Focus Event CSS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/style/style.css#L250-L258)
+
+
+## Mousemove
+
+Voor het gebruik van dit event had ik wat hulp nodig aangezien ik dit erg lastig vond, de bedoeling is dat de muis de coordinaten registreert als de gebruiker ergens anders op de pagina aan het scrollen is. Zelf heb ik dit event gebruikt in combinatie met een 'click' event. Hierdoor blijft het element die aangewezen is de hele tijd de cursor volgen. Hieronder heb ik weer een de 2 snippets en een screenshot ingevoegd:
+
+<img width="500" alt="Scherm­afbeelding 2023-12-12 om 23 11 31" src="https://github.com/DamianR2004/fix-the-flow-ui-events/assets/144007686/0684c0ba-7536-4f4b-a07a-b26f2dc4fcf2">
+
+[MouseMove Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L163-L185)
+
+[MouseMove Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/style/style.css#L307-L309)
+
+## Animationend
+
+Dit zorgt ervoor dat een animatie ook stopt als hij afgelopen is. Ik heb dit wel in mijn site zitten maar ik kan niet zien wat het daadwerkelijk doet. Ik moet hier nog even speciaal voor gaan kijken ov het überhaupt werkt en op welke manier. Ik heb hier alsnog 1 code snippet ingevoegd:
+
+[Animationend Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L45)
+
+
+
+
+
 ### Bronnen
+
+- https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/
+- https://www.kirupa.com/html5/mouse_events_in_javascript.htm
+- https://www.kirupa.com/html5/keyboard_events_in_javascript.htm
+- https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/classList
+- https://developer.mozilla.org/en-US/docs/Web/API/UI_Events
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/click_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/dblclick_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/keypress_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/keyup_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/mouseover_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/mouseleave_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/focus_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/mousemove_event
+- https://developer.mozilla.org/en-US/docs/Web/API/Element/animationend_event
+
+
+
 
 # Integreren
 
