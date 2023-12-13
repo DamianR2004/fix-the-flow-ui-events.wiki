@@ -22,7 +22,7 @@ Ik vind dit een hele handige opdracht omdat ik nog bijna geen javascript ken/heb
 Voordat ik kon beginnen met bouwen heb ik eerst moeten ontwerpen zodat ik een idee had van wat ik moest doen. Door middel van een van de bronnen heb ik de 10 events uitgekozen die ik ook heb gebouwd. Van tevoren wist ik nog niet heel goed hoe de animaties er uit kwamen te zien dus het schetsen was erg lastig en heb veel er later nog bij bedacht. Wel heb ik op mijn schets de events en sommige CSS elementen erbij neergezet. Deze heb ik hieronder ingevoegd: 
 ![IMG_4291](https://github.com/DamianR2004/fix-the-flow-ui-events/assets/144007686/8d07b444-2234-4ce0-90fe-bcf5ab573d18)
 
-# Bouwen
+# Bouwen/Integreren
 
 Voor het bouwen in javascript heb ik gebruik gemaakt van de 3 'basis onderdelen' namelijk:
 
@@ -146,8 +146,11 @@ Dit zorgt ervoor dat een animatie ook stopt als hij afgelopen is. Ik heb dit wel
 
 [Animationend Event JS](https://github.com/DamianR2004/fix-the-flow-ui-events/blob/7a4082092afc816b7cbef4541260bf770213616a/assets/script/main.js#L45)
 
+## Reflectie
 
+Over het algemeen vond ik dit een leuke opdracht om te doen, zoals ik al eerder had gezegd had ik nog nooit Javascript gebruikt dus kon dit best nog wel een uitdaging zijn. Maar toen ik het doorhad was het best goed te doen. Soms was het nog even lastig om verschillende events te vinden en wat ze precies doen maar dit kwam ook helemaal goed. 
 
+Ik vond het nog wel erg lastig om animaties te bedenken bij de elementen. Dus heb ik gebruik gemaakt van de laatst aangeleerde stof die ik van Sanne heb gekregen tijdens de CSS challenges. Hiermee heb ik veel van deze animaties zoals transform, translate, rotate en keyframe weten te gebruiken.
 
 
 ### Bronnen
@@ -172,8 +175,10 @@ Dit zorgt ervoor dat een animatie ook stopt als hij afgelopen is. Ik heb dit wel
 
 
 
-# Integreren
-
-
 
 # Testen
+
+
+Na het live zetten van mijn website kwam ik erachter dat de key down/up/press niet werkt binnen Safari. Ik heb binnen VSCode de liveserver ingesteld op Chrome. In deze browser werken deze events wel zonder problemen, wanneer ik in de console in de inspector kijk worden er geen errors gegeven. Ik heb op internet nog een rondgezocht waar dit aan kon liggen en zag dat meer mensen dit probleem hebben. Ik kon er echter nog niet achterkomen hoe dit op te lossen is, dus gebruik ik het nu in google chrome.
+
+* 
